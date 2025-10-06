@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escaleitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Escaleitor</h1>
+    </header>
+
+    <label for="instrumento">Escolha o instrumento:</label>
+    <select id="instrumento">
+        <option value="alto">Sax Alto</option>
+        <option value="tenor">Sax Tenor / Trompete</option>
+    </select>
+
+    <br></br>
+
+    <label for="pergunta">Qual é o tom?</label>
+    <input id="pergunta" class="pergunta">
+    <button onclick="verificarTom()" class="botao">Ver Escala</button>
+
+    <h2 id="titulo"></h2>
+    <p id="resultado"></p>
+
+    <p class="instrucoes">
+        Use para notas maiores letra maiúscula (X)<br>
+        Para sustenidos (X#)<br>
+        Para notas menores (X-)<br>
+        Para sustenidos menores (X#-)
+    </p>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
